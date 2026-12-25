@@ -63,7 +63,7 @@ npm run dev     # rebuild on save
 | File | Purpose |
 | --- | --- |
 | `style.css` | WordPress theme header, including `SimpleOfferwall Theme: 1` |
-| `simpleofferwall.php` | Dashboard template: calls `sow_theme_enqueue_app()` and prints `<div id="sow-root">` |
+| `simpleofferwall.php` | Dashboard template: calls `simpleofferwall_theme_enqueue_app()` and prints `<div id="sow-root">` |
 | `index.php` | Fallback if the theme is activated as the site theme: redirects to the dashboard |
 | `src/App.tsx` | All pages and layout |
 | `src/theme.css` | Styles |

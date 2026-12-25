@@ -6,8 +6,8 @@
 if (!defined('ABSPATH')) {
   exit();
 }
-if (function_exists('sow_dashboard_url')) {
-  wp_safe_redirect(sow_dashboard_url());
+if (function_exists('simpleofferwall_dashboard_url')) {
+  wp_safe_redirect(simpleofferwall_dashboard_url());
   exit;
 }
 ?><!DOCTYPE html>

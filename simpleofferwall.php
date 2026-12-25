@@ -8,7 +8,7 @@
 if (!defined('ABSPATH')) {
   exit();
 }
-sow_theme_enqueue_app($theme, 'build/app.js', 'build/app.css');
+simpleofferwall_theme_enqueue_app($theme, 'build/app.js', 'build/app.css');
 ?><!DOCTYPE html>
 <html <?php language_attributes(); ?>>
 <head>
